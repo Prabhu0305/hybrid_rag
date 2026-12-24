@@ -1,7 +1,7 @@
 from langchain_core.documents import Document
 import os
 
-ACT_DIR = "/home/uchihakamal/Desktop/ai and ml/project/agora/fulltext/"
+ACT_DIR = os.path.join(os.path.dirname(os.path.abspath(__file__)), "agora", "fulltext")
 def load_all_acts():
     documents = []
 
